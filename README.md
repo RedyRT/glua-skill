@@ -1,16 +1,16 @@
 # GLua Skill
 
-AI-agent skill для разработки на Garry's Mod Lua (GLua): стиль и best practices,
-realm-модель (server/client/menu), структура аддонов, хуки, `net`/NWVar,
-ENT/SWEP/гамемод/Derma, производительность, безопасность, частые ошибки и
-встроенный API-справочник с точными сигнатурами и realm'ами.
+An AI-agent skill for Garry's Mod Lua (GLua) development: style and best practices,
+the realm model (server/client/menu), addon structure, hooks, `net`/NWVar,
+ENT/SWEP/gamemode/Derma patterns, performance, safety, common errors, and a bundled
+API reference with exact signatures and realms.
 
-## Установка
+## Installation
 
-Скопировать папку `glua` в директорию скиллов агента:
+Copy the `glua` folder into your agent's skills directory:
 
 ```bash
-# универсально (OpenCode, Codex, Cursor, Gemini CLI, Copilot, Pi)
+# universal (OpenCode, Codex, Cursor, Gemini CLI, Copilot, Pi)
 cp -r glua ~/.agents/skills/glua
 
 # Claude Code
@@ -19,25 +19,25 @@ cp -r glua ~/.claude/skills/glua
 
 Windows: `%USERPROFILE%\.agents\skills\glua` (PowerShell: `Copy-Item -Recurse glua "$env:USERPROFILE\.agents\skills\glua"`).
 
-После установки скилл подхватывается автоматически на задачах по GLua; при
-необходимости указать явно: «Load the glua skill».
+After installation the skill is picked up automatically on GLua tasks; you can also
+invoke it explicitly: "Load the glua skill".
 
-## Структура
+## Structure
 
-- `glua/SKILL.md` — основной гайд и чеклист.
-- `glua/references/guide.md` — углублённый гайд по realm'ам, сети, ENT/SWEP/GM/Derma.
-- `glua/references/style-guide.md` — полный стайлгайд с примерами good/bad.
-- `glua/references/realms.md`, `addon-structure.md`, `common-errors.md` — устройство GMod и разбор ошибок.
-- `glua/references/{classes,libraries,panels,hooks,enums,assets}` + `globals*.md` — API-справочник.
-- `glua/configs/` — конфиги GLuaLint, StyLua и VS Code.
-- `glua/licenses/` — лицензии и атрибуция.
+- `glua/SKILL.md` — main guide and checklist.
+- `glua/references/guide.md` — in-depth guide to realms, networking, ENT/SWEP/GM/Derma.
+- `glua/references/style-guide.md` — full style guide with good/bad examples.
+- `glua/references/realms.md`, `addon-structure.md`, `common-errors.md` — how GMod works and error diagnosis.
+- `glua/references/{classes,libraries,panels,hooks,enums,assets}` + `globals*.md` — API reference.
+- `glua/configs/` — GLuaLint, StyLua, and VS Code configs.
+- `glua/licenses/` — licenses and attribution.
 
-## Источники и лицензии
+## Sources and Licenses
 
-Основано на:
+Based on:
 
-- [Be1zebub/GLua-Best-Practices](https://github.com/Be1zebub/GLua-Best-Practices) (GPL-3.0) — стиль и практики.
-- [lzmjlrt/gmod-addon-maker](https://github.com/dvcrn/openclaw-skills-marketplace/tree/main/plugins/lzmjlrt--gmod-addon-maker/skills/gmod-addon-maker) — структура аддонов и разбор ошибок.
-- [Alleexxi/glua-claude-skill](https://github.com/Alleexxi/glua-claude-skill) (MIT; API-данные производны от [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/)) — realm-модель, guide и API-справочник.
+- [Be1zebub/GLua-Best-Practices](https://github.com/Be1zebub/GLua-Best-Practices) (GPL-3.0) — style and practices.
+- [lzmjlrt/gmod-addon-maker](https://github.com/dvcrn/openclaw-skills-marketplace/tree/main/plugins/lzmjlrt--gmod-addon-maker/skills/gmod-addon-maker) — addon structure and error diagnosis.
+- [Alleexxi/glua-claude-skill](https://github.com/Alleexxi/glua-claude-skill) (MIT; API data derived from the [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/)) — realm model, guide, and API reference.
 
-Тексты лицензий и NOTICE — в `glua/licenses/`.
+License texts and NOTICE are in `glua/licenses/`.
